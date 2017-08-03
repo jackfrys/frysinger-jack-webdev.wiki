@@ -1,0 +1,3 @@
+Navigate to [this page](http://frysinger-jack-webdev.herokuapp.com/project/#!/) to view the home of the project. Here you will see a list of the stop code names in the MBTA subway system. Click on one or enter one of their names in the search box and click Submit to view the next trains in both directions on all lines operating out of that station.
+
+The back end code does some tricky organization and combines the data from the MBTA system. The API does not natively provide a list of all stops, so I had to combine the results of multiple API calls in the background, which was tricky to do asynchronously.
