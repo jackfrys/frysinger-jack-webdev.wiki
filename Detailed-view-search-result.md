@@ -1,1 +1,1 @@
-Ph
+In the Navigate page, after searching for a station by station code or clicking on one you see, the detail page will appear. That detail page shows the next departing train in each direction on each line operating out of the station.
