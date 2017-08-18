@@ -1,1 +1,3 @@
-Ph
+Each route is made up of a set of steps. Each step includes a station in the MBTA subway system and an action the traveler must make there - such as boarding a train, making a transfer, or leaving the system. The steps are organized in a group like this because there is an inherent ordering to them during travel, but they are still accessible as individual objects as well. This is useful because they can be individually changed, deleted, added, and most importantly, marked as complete during travel.
+
+Log in as Alice, the parent, and go to edit a route. Try deleting, editing, and adding more steps to the route. If you share the trip with children, logging in as Bob will allow you to see the changes there. Mark a step as complete as Bob, and see the completion noted again on Alice's page (navigate to View Children and show Bob's active route).
