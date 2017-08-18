@@ -1,1 +1,3 @@
-Placeholder.
+Each route is stored under the ownership of a user. Log in as Alice, she is a parent. Create a route or observe the ones already there. Then log in as a different parent user, dave/dave, and observe that he does not see that route in his dashboard.
+
+A child user, like bob, will only see a route if his parent alice owns it and has opted to share it with children. This setting can be changed while editing the route.
