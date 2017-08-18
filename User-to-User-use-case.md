@@ -1,1 +1,5 @@
-Placeholder.
+This app is all about user to user interaction. Parents monitor their child travelers as they use the service to navigate the MBTA by themselves.
+
+A parent will create a link to their child's account and selectively share MBTA routs they create with them. Routes shared by the parent will automatically be visible in the child's account. When a child selects a route to begin following it, the parent will see this reflected in their account. And when the child marks a particular step of the route as completed, the parent will see that as well.
+
+Log into Alice's account. She's a parent. Select or create a route, and edit it so it's available to children. Then log into Bob's account. He's Alice's child. Observe the route in Bob's dashboard, and make it the active route. Mark off one or more steps as complete. Log back into Alice, view her children, and view Bob's active route. You can see the steps marked as complete.
